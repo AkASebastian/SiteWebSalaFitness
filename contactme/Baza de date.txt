@@ -1,0 +1,2 @@
+Are o baza de format contactme , unde verifica emailul
+Iar ca securitate am adaugat un capcha care se schimba de fiecare data la refresh

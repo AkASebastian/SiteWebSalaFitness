@@ -1,0 +1,1 @@
+Folderul trebuie sa fie in xampp in htdocs (el este denumit contactme ca asa este denumit si in baza de date , numele poate fi schimbat)
